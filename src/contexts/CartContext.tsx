@@ -261,7 +261,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     () => ({
       cart,
       loading,
-      itemCount: cart?.totals.itemCount ?? 0,
+      itemCount: cart?.totals?.itemCount ?? 0,
       zipCode,
       shippingMethod,
       addItem,
