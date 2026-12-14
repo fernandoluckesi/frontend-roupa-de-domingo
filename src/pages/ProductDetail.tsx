@@ -314,6 +314,18 @@ const imageIndexForColor = (images: ProductImage[], color?: string | null) =>
 const unique = (values: (string | null | undefined)[]) =>
   Array.from(new Set(values.filter((v): v is string => Boolean(v))));
 
+/**
+ * Cores na ordem das fotos da galeria: o botão de cada cor fica na mesma posição da foto dela.
+ * Cores sem foto vão para o fim, na ordem em que vieram.
+ */
+const colorsInImageOrder = (colors: string[], images: ProductImage[]) => {
+  const rank = (color: string) => {
+    const index = images.findIndex((img) => img.color === color);
+    return index < 0 ? Number.MAX_SAFE_INTEGER : index;
+  };
+  return [...colors].sort((a, b) => rank(a) - rank(b));
+};
+
 export default function ProductDetail() {
   const { slug = "" } = useParams();
   const navigate = useNavigate();
@@ -352,7 +364,9 @@ export default function ProductDetail() {
           priceCents: variants[0]?.priceCents ?? data.basePriceCents,
         });
         setProduct({ ...data, variants });
-        const first = variants[0];
+        // Começa na cor da primeira foto, para a galeria abrir na foto 1
+        const firstColor = colorsInImageOrder(unique(variants.map((v) => v.color)), data.images)[0];
+        const first = variants.find((v) => v.color === firstColor) ?? variants[0];
         setSize(first?.size ?? null);
         setColor(first?.color ?? null);
         setImageIndex(imageIndexForColor(data.images, first?.color));
@@ -367,7 +381,7 @@ export default function ProductDetail() {
     [product],
   );
   const colors = useMemo(
-    () => unique(product?.variants.map((v) => v.color) ?? []),
+    () => colorsInImageOrder(unique(product?.variants.map((v) => v.color) ?? []), product?.images ?? []),
     [product],
   );
   const models = useMemo(
