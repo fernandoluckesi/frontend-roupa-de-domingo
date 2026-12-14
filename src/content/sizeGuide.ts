@@ -115,7 +115,7 @@ export const SIZE_GUIDES: SizeGuide[] = [
     kind: "apparel",
     categorySlug: "moletons",
     title: "Moletons",
-    base: "Gildan 18500 Heavy Blend (canguru com capuz)",
+    base: "Moletom gola careca (sem capuz)",
     fit: "Modelagem unissex ampla. Para um caimento mais justo, escolha um tamanho abaixo do habitual.",
     product: [
       {
@@ -150,7 +150,6 @@ export const SIZE_GUIDES: SizeGuide[] = [
     composition: [
       "50% algodão pré-encolhido e 50% poliéster",
       "Gramatura 271 g/m²",
-      "Capuz forrado com cordão, bolso canguru",
       "Punhos e barra em ribana 1×1 com elastano",
     ],
     care: DTG_CARE,
@@ -174,27 +173,6 @@ export const SIZE_GUIDES: SizeGuide[] = [
       "Evite choque térmico (água fervente em caneca gelada).",
     ],
     origin: "Peça fabricada na China; estampada no Brasil.",
-  },
-  {
-    kind: "object",
-    categorySlug: "garrafas",
-    title: "Garrafas",
-    base: "Stainless Steel Water Bottle 17 oz",
-    specs: [
-      { label: "Capacidade", value: "500 ml (17 oz)" },
-      { label: "Dimensões", value: "27 cm de altura × 7 cm de diâmetro" },
-      { label: "Material", value: "Aço inoxidável com parede dupla a vácuo" },
-      {
-        label: "Térmica",
-        value: "Mantém a bebida quente ou gelada por cerca de 6 horas",
-      },
-      { label: "Tampa", value: "Rosqueável, sem odor e à prova de vazamento" },
-    ],
-    care: [
-      "Lave apenas à mão; não vai à lava-louças nem ao micro-ondas.",
-      "Não deixe líquido dentro por mais de 24 horas.",
-    ],
-    origin: "Fabricada na China e enviada do exterior.",
   },
 ];
 

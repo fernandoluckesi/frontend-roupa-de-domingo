@@ -94,7 +94,7 @@ function monogramSvg({ letters, bg, radius = 112, size = 512, inset = 0 }) {
 // ---------- Imagem Open Graph ----------
 function ogSvg() {
   const w = wordmark({ title: C.snow, tagline: C.lime, x: 80, y: 170, scale: 1.05 });
-  const l1 = textPath(grotesk, "Camisetas, moletons, canecas, capas e garrafas", { size: 32, x: 84, y: 470 });
+  const l1 = textPath(grotesk, "Camisetas, moletons e canecas", { size: 32, x: 84, y: 470 });
   const l2 = textPath(grotesk, "com humor ácido. Produção sob demanda.", { size: 32, x: 84, y: 518 });
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="${C.black}"/>

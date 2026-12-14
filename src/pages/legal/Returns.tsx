@@ -46,12 +46,12 @@ export default function Returns() {
 
       <h2 id="defeito">2. Produto com defeito (garantia legal de 90 dias)</h2>
       <p>
-        Camisetas, moletons, canecas e garrafas são produtos duráveis: você tem{" "}
+        Camisetas, moletons e canecas são produtos duráveis: você tem{" "}
         <strong>90 dias a partir do recebimento</strong> para reclamar de defeito aparente (CDC,
         art. 26, II). Defeito que só aparece com o uso (vício oculto) tem o mesmo prazo, contado a
         partir de quando ele aparecer (art. 26, § 3º).
       </p>
-      <p>Exemplos de defeito: estampa descascando ou trincada, costura aberta, caneca rachada, capa que não encaixa no modelo comprado, garrafa vazando, produto diferente do pedido ou tamanho trocado.</p>
+      <p>Exemplos de defeito: estampa descascando ou trincada, costura aberta, caneca rachada, produto diferente do pedido ou tamanho trocado.</p>
       <p>
         Temos até <strong>30 dias</strong> para resolver o problema (art. 18, § 1º). Se não
         resolvermos nesse prazo — ou se preferir desde já quando o defeito tornar o produto

@@ -9,7 +9,7 @@ export type Humor =
 
 /**
  * Publico-alvo da peca. UNISSEX funciona como "qualquer" no filtro: escolher
- * MASCULINO ou FEMININO tambem traz as pecas unissex (caneca, garrafa e
+ * MASCULINO ou FEMININO tambem traz as pecas unissex (caneca e
  * modelagem sem corte especifico).
  */
 export type Gender = "UNISSEX" | "MASCULINO" | "FEMININO";

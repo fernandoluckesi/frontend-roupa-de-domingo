@@ -27,7 +27,7 @@ export default function Terms() {
         Este site é operado por <strong>{COMPANY.legalName}</strong>, CNPJ{" "}
         {COMPANY.cnpj}, com endereço em {COMPANY_ADDRESS_LINE} (“
         {COMPANY.tradeName}”, “nós”). Estes Termos regulam o acesso ao site e a
-        compra de produtos (camisetas, moletons, canecas e garrafas com estampas
+        compra de produtos (camisetas, moletons e canecas com estampas
         próprias).
       </p>
       <p>

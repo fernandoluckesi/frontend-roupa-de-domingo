@@ -131,7 +131,7 @@ export default function Home() {
             Roupa que diz <mark>o que você não diz</mark> em voz alta.
           </h1>
           <p>
-            Camisetas, moletons, canecas e garrafas com estampas de humor de
+            Camisetas, moletons e canecas com estampas de humor de
             péssima qualidade. Compre hoje e não se arrependa amanhã. Deixe para
             se arrepender quando chegar na tua casa
           </p>

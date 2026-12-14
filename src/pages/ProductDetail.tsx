@@ -605,9 +605,9 @@ export default function ProductDetail() {
 
             {colors.length > 0 && (
               <OptionRow>
-                {/* Em canecas e garrafas a opção escolhe o modelo da peça (branca, mágica, Queta Soft...) */}
+                {/* Em canecas a opção escolhe o modelo da peça (branca, preta, mágica...) */}
                 <Label>
-                  {["canecas", "garrafas"].includes(product.category?.slug)
+                  {product.category?.slug === "canecas"
                     ? "Modelo"
                     : "Cor"}
                 </Label>

@@ -23,12 +23,12 @@ const TITLES: Record<string, { title: string; description: string }> = {
   "/": {
     title: "Roupa de Domingo — camisetas engraçadas e estampas com humor ácido",
     description:
-      "Camisetas, moletons, canecas e garrafas com estampas de humor de péssima qualidade. Compre hoje e não se arrependa amanhã. Deixe para se arrepender quando chegar na tua casa",
+      "Camisetas, moletons e canecas com estampas de humor de péssima qualidade. Compre hoje e não se arrependa amanhã. Deixe para se arrepender quando chegar na tua casa",
   },
   "/catalogo": {
     title: "Camisetas engraçadas, moletons e canecas — catálogo",
     description:
-      "Camisetas engraçadas, moletons, canecas e garrafas com estampas de humor ácido. Presente criativo com entrega para todo o Brasil.",
+      "Camisetas engraçadas, moletons e canecas com estampas de humor ácido. Presente criativo com entrega para todo o Brasil.",
   },
   "/carrinho": {
     title: "Carrinho",
