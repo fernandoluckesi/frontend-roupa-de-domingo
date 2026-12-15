@@ -225,7 +225,7 @@ export function Header() {
 
   return (
     <Bar>
-      <Strip>Frete grátis acima de R$ 249</Strip>
+      <Strip>Frete grátis acima de R$ 500</Strip>
       <Inner>
         <MenuButton
           type="button"

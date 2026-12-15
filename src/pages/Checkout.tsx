@@ -761,11 +761,12 @@ export default function Checkout() {
         <SubHead>Forma de envio</SubHead>
         <Methods>
           {shipping.options.map((option) => (
-            <Method key={option.method} $active={shippingMethod === option.method}>
+            // Marca a opcao que o servidor cotou (se o PAC nao atende o CEP, so vem o SEDEX)
+            <Method key={option.method} $active={(shipping.selected?.method ?? shippingMethod) === option.method}>
               <input
                 type="radio"
                 name="shipping-method"
-                checked={shippingMethod === option.method}
+                checked={(shipping.selected?.method ?? shippingMethod) === option.method}
                 onChange={() => void setShipping(deliveryZip, option.method)}
               />
               <span>

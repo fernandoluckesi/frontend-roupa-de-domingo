@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 import { LegalPage } from "../../components/legal/LegalPage";
 import { COMPANY } from "../../config/company";
 
-/** Mesmo limite do backend (FREE_SHIPPING_THRESHOLD_CENTS, padrão 24900). */
-const FREE_SHIPPING_FROM = "R$ 249,00";
+/** Mesmo limite do backend (FREE_SHIPPING_THRESHOLD_CENTS, padrão 50000). */
+const FREE_SHIPPING_FROM = "R$ 500,00";
 
 export default function Shipping() {
   return (
