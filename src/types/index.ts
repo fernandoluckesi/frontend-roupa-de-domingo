@@ -123,14 +123,16 @@ export interface ShippingOption {
   method: "economico" | "expresso";
   label: string;
   priceCents: number;
+  /** Transporte máximo em dias úteis, contado da postagem */
   estimatedDays: number;
+  /** Prazo total em dias úteis: produção + transporte */
   minDays?: number;
   maxDays?: number;
-  /** YYYY-MM-DD, quando a transportadora informa */
+  /** YYYY-MM-DD: data máxima prevista, contando os dias úteis a partir de hoje */
   estimatedDeliveryDate?: string | null;
   carrier: string;
-  /** "tabela" = tabela própria por região (Correios) */
-  source?: "tabela";
+  /** "melhorenvio" = cotação real dos Correios; "tabela" = estimativa própria de reserva */
+  source?: "melhorenvio" | "tabela";
 }
 
 export interface Cart {

@@ -788,7 +788,7 @@ export default function ProductDetail() {
             <Facts>
               <li>SKU {selectedVariant?.sku}</li>
               <li>
-                Produção sob demanda em 2 a 4 dias úteis, mais o prazo de
+                Produção sob demanda em 1 dia útil, mais o prazo de
                 transporte
               </li>
               <li>Estampado e embalado por nós, enviado pelos Correios</li>

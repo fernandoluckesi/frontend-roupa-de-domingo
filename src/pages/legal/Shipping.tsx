@@ -20,8 +20,8 @@ export default function Shipping() {
       <h2 id="producao">1. Produção sob demanda</h2>
       <p>
         Depois que o pagamento é aprovado, o pedido entra na nossa fila de produção: a gente
-        estampa, confere e embala cada item. A produção leva em média{" "}
-        <strong>2 a 4 dias úteis</strong>, e todos os itens do pedido seguem juntos no mesmo
+        estampa, confere e embala cada item. A produção leva{" "}
+        <strong>1 dia útil</strong>, e todos os itens do pedido seguem juntos no mesmo
         pacote.
       </p>
       <p>
@@ -40,9 +40,9 @@ export default function Shipping() {
         <li>no carrinho e no checkout, antes de confirmar o pedido.</li>
       </ul>
       <p>
-        O prazo exibido é o de transporte depois da postagem, que acontece ao fim da produção. É
-        uma estimativa; atrasos dos Correios, greves ou eventos climáticos podem alterá-la, e
-        nesses casos avisamos você por e-mail.
+        O prazo exibido já soma a produção e o transporte dos Correios, em dias úteis, e vem com
+        a data prevista de chegada. É uma estimativa; atrasos dos Correios, greves ou eventos
+        climáticos podem alterá-la, e nesses casos avisamos você por e-mail.
       </p>
 
       <h2 id="frete-gratis">3. Frete grátis</h2>
