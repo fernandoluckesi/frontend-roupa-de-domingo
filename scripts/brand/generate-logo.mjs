@@ -141,6 +141,16 @@ write(
 );
 write(path.join(PUBLIC, "og-default.png"), png(ogSvg(), 1200));
 
+// Cabeçalho dos e-mails (exibido com 240px). Fundo opaco: cliente que troca as cores não apaga o texto branco
+const emailMark = wordmark({ title: C.snow, tagline: C.lime });
+write(
+  path.join(PUBLIC, "email", "logo.png"),
+  png(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${emailMark.width} ${emailMark.height}" width="${emailMark.width}" height="${emailMark.height}"><rect width="100%" height="100%" fill="${C.black}"/>${emailMark.g}</svg>`,
+    720,
+  ),
+);
+
 // Paths para o componente React (herda as cores do tema)
 write(
   path.join(ROOT, "src", "components", "brand", "brandPaths.ts"),
