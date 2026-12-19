@@ -66,6 +66,12 @@ server {
     include /etc/nginx/conf.d/security-headers.inc;
   }
 
+  # Produtos com endereco renomeado: 301 para o novo (links antigos do Instagram, Google e WhatsApp)
+  location = /produto/camiseta-deita-vai-e-dieta-vem {
+    absolute_redirect off;
+    return 301 /produto/camiseta-dieta-vai-e-dieta-vem$is_args$args;
+  }
+
   # SPA: qualquer rota desconhecida cai no index.html (inclui a pagina 404 do React)
   location / {
     try_files $uri $uri/ /index.html;
