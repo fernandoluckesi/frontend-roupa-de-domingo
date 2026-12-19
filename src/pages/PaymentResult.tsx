@@ -65,6 +65,17 @@ const Line = styled.div<{ $strong?: boolean }>`
   margin-bottom: ${({ theme }) => theme.spacing(2)};
 `;
 
+/** Aviso de pedido nao localizado: card estreito, texto e botao centralizados. */
+const NotFoundCard = styled(Card)`
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: center;
+
+  p {
+    margin-bottom: ${({ theme }) => theme.spacing(4)};
+  }
+`;
+
 const COPY = {
   sucesso: {
     tone: "success" as const,
@@ -238,19 +249,20 @@ export default function PaymentResult() {
             </Stack>
           </Card>
         ) : (
-          <Card>
-            <p style={{ marginBottom: "16px" }}>
+          <NotFoundCard>
+            <p>
               Não localizamos o pedido nesta sessão. Se você pagou, o e-mail de
               confirmação chega em instantes.
             </p>
             <Button
               as={Link}
               to="/conta/pedidos"
+              $full
               style={{ textDecoration: "none" }}
             >
               Ver meus pedidos
             </Button>
-          </Card>
+          </NotFoundCard>
         )}
       </Container>
     </Section>
