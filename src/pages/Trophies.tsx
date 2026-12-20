@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import styled from "styled-components";
 import { useEasterEggs } from "../contexts/EasterEggContext";
+import { reopenHumorWarning } from "../hooks/useHumorWarning";
 import { Button, Card, Container, Loading, Section } from "../components/ui";
 
 const Head = styled.div`
@@ -100,6 +101,21 @@ const Egg = styled(Card)<{ $found: boolean }>`
     font-style: italic;
   }
 
+  button.hint {
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: inherit;
+    text-align: left;
+    text-decoration: underline dotted;
+    text-underline-offset: 4px;
+    cursor: pointer;
+
+    &:hover {
+      color: ${({ theme }) => theme.colors.text};
+    }
+  }
+
   .message {
     font-size: 0.88rem;
     color: ${({ theme }) => theme.colors.textSoft};
@@ -176,6 +192,15 @@ export default function Trophies() {
                   <p className="message">{egg.message}</p>
                   {egg.rewardCoupon && <code>{egg.rewardCoupon.code}</code>}
                 </>
+              ) : egg.code === "PAMONHA_MOLE" ? (
+                // Quem ja aceitou o aviso nao o veria mais: a dica o traz de volta
+                <button
+                  type="button"
+                  className="hint"
+                  onClick={reopenHumorWarning}
+                >
+                  {egg.hint}
+                </button>
               ) : (
                 <p className="hint">{egg.hint}</p>
               )}

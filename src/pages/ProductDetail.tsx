@@ -288,7 +288,7 @@ const Facts = styled.ul`
   li::before {
     content: "·";
     margin-right: ${({ theme }) => theme.spacing(2)};
-    color: ${({ theme }) => theme.colors.highlight};
+    color: ${({ theme }) => theme.colors.accent};
     font-weight: 800;
   }
 `;

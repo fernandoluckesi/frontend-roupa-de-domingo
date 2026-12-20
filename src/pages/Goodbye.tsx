@@ -1,22 +1,20 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import styled from "styled-components";
+import { SoftPamonha } from "../components/easter-eggs/SoftPamonha";
 import { Button, Container, Section } from "../components/ui";
+import { useEasterEggs } from "../contexts/EasterEggContext";
+import { restoreHumorWarning } from "../hooks/useHumorWarning";
 
 /**
  * Destino de quem escolhe "Sou pamonha mole, quero sair" no aviso de humor.
- * Conteudo provisorio: a zoeira definitiva ainda vai ser definida.
- * Rota silenciosa (config/quietRoutes.ts): nenhum modal por cima.
+ * Rota silenciosa (config/quietRoutes.ts): nenhum modal por cima, só o toast
+ * do troféu.
  */
 
 const Wrapper = styled.div`
   text-align: center;
-  padding: ${({ theme }) => theme.spacing(18)} 0;
-
-  .emoji {
-    font-size: clamp(3rem, 10vw, 5rem);
-    line-height: 1;
-    margin-bottom: ${({ theme }) => theme.spacing(4)};
-  }
+  padding: ${({ theme }) => theme.spacing(6)} 0;
 
   h1 {
     font-family: ${({ theme }) => theme.fonts.heading};
@@ -24,27 +22,43 @@ const Wrapper = styled.div`
     line-height: 1.1;
     text-transform: uppercase;
     color: ${({ theme }) => theme.colors.accent};
-    margin-bottom: ${({ theme }) => theme.spacing(8)};
+    margin: ${({ theme }) => theme.spacing(5)} 0 ${({ theme }) => theme.spacing(3)};
+  }
+
+  p {
+    color: ${({ theme }) => theme.colors.textSoft};
+    max-width: 42ch;
+    margin: 0 auto ${({ theme }) => theme.spacing(7)};
   }
 `;
 
 export default function Goodbye() {
+  const { discover } = useEasterEggs();
+
+  // Easter egg PAMONHA_MOLE: amarelar no aviso de entrada
+  useEffect(() => {
+    // Vindo da dica em /trofeus a pagina chegaria rolada, cortando a pamonha
+    window.scrollTo(0, 0);
+    restoreHumorWarning();
+    void discover("PAMONHA_MOLE");
+  }, [discover]);
+
   return (
-    <Section>
+    <Section $tight>
       <Container>
         <Wrapper>
-          <p className="emoji" aria-hidden="true">
-            😭
-          </p>
+          <SoftPamonha />
           <h1>Que tistreza</h1>
+          <p>
+            Retrato fiel de quem tem medo de uma loja de camiseta.
+          </p>
           <Button
             as={Link}
             to="/"
             $size="lg"
             style={{ textDecoration: "none" }}
           >
-            Me arrependi, quero voltar (Isso não é uma mensagem para teu ou tua
-            ex)
+            Ir para a tela inicial
           </Button>
         </Wrapper>
       </Container>

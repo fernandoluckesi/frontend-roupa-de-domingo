@@ -250,7 +250,7 @@ export default function Account() {
           </Stat>
           <Stat>
             <strong>
-              {progress ? `${progress.found}/${progress.total}` : "0/8"}
+              {progress ? `${progress.found}/${progress.total}` : "0/9"}
             </strong>
             <small>easter eggs</small>
           </Stat>

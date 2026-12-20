@@ -41,6 +41,18 @@ export function acceptHumorWarning() {
   listeners.forEach((listener) => listener());
 }
 
+/** Mostra o aviso de novo nesta aba, sem esquecer a confirmacao ja gravada (dica do troféu PAMONHA_MOLE). */
+export function reopenHumorWarning() {
+  acceptedInMemory = false;
+  listeners.forEach((listener) => listener());
+}
+
+/** Volta ao que esta gravado: quem so reabriu o aviso nao precisa confirmar outra vez. */
+export function restoreHumorWarning() {
+  acceptedInMemory = readAccepted();
+  listeners.forEach((listener) => listener());
+}
+
 /** Reativo: re-renderiza quando o aviso for confirmado. */
 export function useHumorWarningAccepted(): boolean {
   return useSyncExternalStore(subscribe, isHumorWarningAccepted, () => false);

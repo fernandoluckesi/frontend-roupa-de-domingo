@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import styled, { type DefaultTheme } from "styled-components";
+import styled from "styled-components";
 import { Icon } from "../ui/Icon";
 
 export type CheckoutStep = "carrinho" | "identificacao" | "entrega" | "pagamento";
@@ -11,12 +11,6 @@ const STEPS: { key: CheckoutStep; label: string; to: string }[] = [
   { key: "pagamento", label: "Pagamento", to: "/checkout?etapa=pagamento" },
 ];
 
-type StepState = "done" | "current" | "next";
-
-/** Feito em lima, atual em laranja: a mesma leitura da barra de progresso dos e-mails */
-const stepColor = (theme: DefaultTheme, state: StepState, next: string) =>
-  ({ done: theme.colors.accent, current: theme.colors.highlight, next })[state];
-
 const List = styled.ol`
   display: flex;
   align-items: center;
@@ -27,7 +21,7 @@ const List = styled.ol`
   overflow-x: auto;
 `;
 
-const Item = styled.li<{ $state: StepState }>`
+const Item = styled.li<{ $state: "done" | "current" | "next" }>`
   display: flex;
   align-items: center;
   gap: ${({ theme }) => theme.spacing(2)};
@@ -44,8 +38,8 @@ const Item = styled.li<{ $state: StepState }>`
     border-radius: 50%;
     font-size: 0.78rem;
     font-weight: 700;
-    border: 1px solid ${({ theme, $state }) => stepColor(theme, $state, theme.colors.border)};
-    background: ${({ theme, $state }) => stepColor(theme, $state, "transparent")};
+    border: 1px solid ${({ theme, $state }) => ($state === "next" ? theme.colors.border : theme.colors.accent)};
+    background: ${({ theme, $state }) => ($state === "next" ? "transparent" : theme.colors.accent)};
     color: ${({ theme, $state }) => ($state === "next" ? theme.colors.textFaint : theme.colors.accentText)};
   }
 

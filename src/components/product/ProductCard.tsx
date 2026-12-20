@@ -42,8 +42,8 @@ const Flag = styled.span`
   position: absolute;
   top: ${({ theme }) => theme.spacing(3)};
   left: ${({ theme }) => theme.spacing(3)};
-  background: ${({ theme }) => theme.colors.highlight};
-  color: ${({ theme }) => theme.colors.highlightText};
+  background: ${({ theme }) => theme.colors.accent};
+  color: ${({ theme }) => theme.colors.accentText};
   font-size: 0.68rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -88,11 +88,6 @@ const Price = styled.div`
     font-size: 0.76rem;
     color: ${({ theme }) => theme.colors.textFaint};
   }
-
-  .new {
-    color: ${({ theme }) => theme.colors.highlight};
-    font-weight: 600;
-  }
 `;
 
 export function ProductCard({ product }: { product: Product }) {
@@ -124,7 +119,7 @@ export function ProductCard({ product }: { product: Product }) {
         <p>{product.shortDescription}</p>
         <Price>
           <strong>{formatBRL(cheapest)}</strong>
-          <small className={product.ratingCount > 0 ? undefined : "new"}>
+          <small>
             {product.ratingCount > 0
               ? `★ ${product.rating.toFixed(1)} (${product.ratingCount})`
               : "Novidade"}

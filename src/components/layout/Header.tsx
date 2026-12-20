@@ -190,8 +190,8 @@ const Count = styled.em`
   height: 20px;
   padding: 0 5px;
   border-radius: ${({ theme }) => theme.radius.pill};
-  background: ${({ theme }) => theme.colors.highlight};
-  color: ${({ theme }) => theme.colors.highlightText};
+  background: ${({ theme }) => theme.colors.accent};
+  color: ${({ theme }) => theme.colors.accentText};
   font-size: 0.68rem;
   font-weight: 800;
   font-style: normal;
