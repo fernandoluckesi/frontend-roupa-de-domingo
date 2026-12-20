@@ -26,7 +26,7 @@ const Hero = styled.section`
 
   mark {
     background: none;
-    color: ${({ theme }) => theme.colors.accent};
+    color: ${({ theme }) => theme.colors.highlight};
   }
 
   p {
@@ -87,7 +87,7 @@ const CategoryCard = styled(Link)`
 
 const EggStrip = styled.div`
   background: ${({ theme }) => theme.colors.surface};
-  border: 1px dashed ${({ theme }) => theme.colors.border};
+  border: 1px dashed ${({ theme }) => theme.colors.highlight};
   border-radius: ${({ theme }) => theme.radius.lg};
   padding: ${({ theme }) => theme.spacing(7)};
   display: flex;
@@ -99,6 +99,11 @@ const EggStrip = styled.div`
   h3 {
     font-size: 1.25rem;
     margin-bottom: ${({ theme }) => theme.spacing(2)};
+  }
+
+  mark {
+    background: none;
+    color: ${({ theme }) => theme.colors.highlight};
   }
 
   p {
@@ -222,7 +227,7 @@ export default function Home() {
         <Container>
           <EggStrip>
             <div>
-              <h3>Existem 8 easter eggs escondidos nesta loja</h3>
+              <h3>Existem <mark>8 easter eggs</mark> escondidos nesta loja</h3>
               <p>
                 Alguns liberam cupom de verdade. Nenhum deles aparece em menu.
                 Dica gratuita: códigos de videogame dos anos 80 ainda funcionam

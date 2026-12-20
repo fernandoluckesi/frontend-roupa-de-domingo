@@ -11,7 +11,7 @@ const Wrapper = styled.div`
   h1 {
     font-size: clamp(4rem, 14vw, 9rem);
     line-height: 0.9;
-    color: ${({ theme }) => theme.colors.accent};
+    color: ${({ theme }) => theme.colors.highlight};
     margin-bottom: ${({ theme }) => theme.spacing(5)};
   }
 

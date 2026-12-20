@@ -28,7 +28,8 @@ export const palette = {
   steel: "#8b8b95",
 
   // Cores dos tipos de humor (secundárias)
-  orange: "#ff9f40",
+  // Laranja das estampas (backend scripts/artwork/graphic-styles.js): também é a cor de destaque
+  orange: "#f5a83b",
   violet: "#9d8cff",
   mint: "#4ee6c1",
   pink: "#ff6b9d",
@@ -55,6 +56,9 @@ export interface AppTheme {
     accent: string;
     accentDark: string;
     accentText: string;
+    /** Segunda cor da marca: a parte engraçada da frase, selos e o que é atual. Botão e link usam accent */
+    highlight: string;
+    highlightText: string;
     danger: string;
     dangerText: string;
     warning: string;
@@ -93,6 +97,8 @@ export const theme: AppTheme = {
     accent: palette.lime,
     accentDark: palette.limeDark,
     accentText: palette.ink,
+    highlight: palette.orange,
+    highlightText: palette.ink,
     danger: palette.red,
     dangerText: palette.white,
     warning: palette.amber,
@@ -170,6 +176,8 @@ export const sundayTheme: AppTheme = {
     accent: "#7a5a1c",
     accentDark: "#5f4615",
     accentText: "#ffffff",
+    highlight: "#a84a00",
+    highlightText: "#ffffff",
     danger: "#b42318",
     success: "#17703a",
   },
@@ -189,6 +197,8 @@ export const chaosTheme: AppTheme = {
     accentDark: "#d0149f",
     // Texto escuro sobre o rosa: branco dava 3.2:1 (abaixo do AA)
     accentText: "#15021f",
+    highlight: "#ffb020",
+    highlightText: "#15021f",
     textFaint: "#9a8fa6",
   },
 };

@@ -42,7 +42,7 @@ const Panel = styled.div`
     font-size: 0.85rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: ${({ theme }) => theme.colors.accent};
+    color: ${({ theme }) => theme.colors.highlight};
   }
 
   h2 {
